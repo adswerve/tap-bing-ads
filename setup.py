@@ -22,7 +22,7 @@ setup(
     ],
     extras_require={
         'test': [
-            'pylint==2.14.0'
+            'pylint==4.0.9'
         ],
         'dev': [
             'ipdb'
